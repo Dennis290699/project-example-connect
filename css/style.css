@@ -1,13 +1,13 @@
 /* Variables de diseño */
 :root {
   --primary: #6c63ff;
-  --primary-dark: #5a52d5;
-  --secondary: #f8f9fa;
+  --primary-dark: #17116b;
+  --secondary: #446b92;
   --text: #333;
   --text-light: #777;
-  --border: #ddd;
+  --border: #000000;
   --radius: 12px;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --shadow: 0 20px 30px srgba(0, 0, 0, 0.1);
   --transition: all 0.3s ease;
   --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -135,6 +135,30 @@ body {
   transform: scale(1.03);
 }
 
+.btn2 {
+  width: 80%;
+  padding: 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.btn2:hover {
+  background: white;
+  color: var(--primary);
+  border-color: var(--primary);
+  transform: scale(1.03);
+}
+
+
+
 .links {
   margin-top: 20px;
   display: flex;
@@ -182,6 +206,10 @@ body {
   }
 
   .btn {
+    font-size: 0.95rem;
+  }
+
+  .btn2 {
     font-size: 0.95rem;
   }
 }
